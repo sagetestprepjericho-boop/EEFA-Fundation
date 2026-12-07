@@ -508,7 +508,8 @@ footer{background:var(--graphite);color:#C9CCD2;padding:64px 0 36px;font-family:
     </div>
     <div class="legal">
       <p>© <span id="yr"></span> EEFA Foundation Inc.</p>
-      <p>Programs, scholarships, and partnerships on this site are planned and not yet active. Nothing here represents IRS tax-exempt status.</p>
+      <p>Programs, scholarships, and partnerships on this site are planned and launching in phases.</p>
+      <p>EEFA Foundation Inc. is a 501(c)(3) tax-exempt nonprofit organization. EIN: 43-2771849. Mailing address: 15 Jericho Turnpike, Jericho, NY 11753. Contributions are tax-deductible to the extent allowed by law.</p>
     </div>
   </div>
 </footer>
@@ -577,7 +578,7 @@ footer{background:var(--graphite);color:#C9CCD2;padding:64px 0 36px;font-family:
   const A = {
     v:{h:'Tutor, mentor, or coach',p:'Help a student with algebra, review a college essay, coach a math team, or mentor a research project. Tell us what you know and when you are free.',l:'Volunteer with EEFA',i:'Volunteering'},
     p:{h:'Bring programs to your students',p:'Schools, libraries, and community groups can host tutoring, test prep, and workshops, or work with us to design something new.',l:'Start a partnership',i:'School partnership'},
-    s:{h:'Fund a seat',p:'Gifts pay for scholarships and keep programs free for families. Giving opens once our nonprofit status is confirmed; leave your email to hear first.',l:'Hear when giving opens',i:'Giving'}
+    s:{h:'Fund a seat',p:'Gifts pay for scholarships and keep programs free for families. Contributions are tax-deductible to the extent allowed by law; leave your email and we'll tell you how to give.',l:'Hear when giving opens',i:'Giving'}
   };
   const ans = document.getElementById('answer');
   const show = k => { const a = A[k]; ans.innerHTML = `<h3>${a.h}</h3><p>${a.p}</p><a href="#contact" data-interest="${a.i}">${a.l}</a>`; };
