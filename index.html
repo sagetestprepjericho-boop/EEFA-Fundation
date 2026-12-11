@@ -27,7 +27,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NGO", "name": "EEFA Foundation Inc", "alternateName": ["EEFA Foundation", "Equal Education For All"], "url": "https://www.eefafoundation.org/", "logo": "https://www.eefafoundation.org/apple-touch-icon.png", "image": "https://www.eefafoundation.org/og-image.jpg", "description": "EEFA Foundation expands access to tutoring, test prep, STEM and research programs, college access, and scholarships for students facing financial or other barriers.", "email": "info@eefafoundation.org", "taxID": "43-2771849", "nonprofitStatus": "Nonprofit501c3", "address": {"@type": "PostalAddress", "streetAddress": "15 Jericho Turnpike", "addressLocality": "Jericho", "addressRegion": "NY", "postalCode": "11753", "addressCountry": "US"}, "contactPoint": {"@type": "ContactPoint", "contactType": "general inquiries", "email": "info@eefafoundation.org"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=EB+Garamond:ital,wght@0,600;1,500&display=swap" rel="stylesheet">
 <style>
 :root{
   --navy:#0E2A4D; --navy-2:#143762; --navy-ink:#0A1F3A;
@@ -96,6 +96,16 @@ nav a:hover{color:var(--teal)}
 .ring{position:absolute;inset:-8%;border:1px solid rgba(255,255,255,.12);border-radius:50%}
 .art-card{position:relative;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.45);transform:rotate(-2deg)}
 .art-card svg{display:block;width:100%;height:auto}
+.dream{position:relative;color:var(--navy);border-radius:28px;padding:34px 32px 28px;text-align:center;transform:rotate(-1.5deg);border:1.5px solid transparent;background:radial-gradient(120% 70% at 50% 0%,#FFFDF6 0%,#F8F0DD 70%) padding-box,linear-gradient(135deg,#F6D88F,#B8862E 40%,#F3D58E 65%,#B07A22) border-box;box-shadow:0 40px 70px -30px rgba(0,0,0,.6),0 0 0 8px rgba(232,176,75,.10)}
+.dream::before{content:"";position:absolute;inset:10px;border-radius:20px;border:1px solid rgba(184,134,46,.35);pointer-events:none}
+.dream-ic{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--navy);color:var(--gold);box-shadow:0 0 0 5px #F8F0DD,0 0 0 6px rgba(184,134,46,.45)}
+.hero .dream-k{max-width:16em;margin:16px auto 22px;font-family:"EB Garamond",Georgia,serif;font-weight:600;font-size:1.85rem;line-height:1.12;color:var(--navy)}
+.hero .dream-k em{font-style:italic;color:#9A6A14}
+.dream-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.dream-list li{font-family:"EB Garamond",Georgia,serif;font-weight:600;font-size:1.18rem;line-height:1;padding:10px 16px;border-radius:999px;background:#fff;color:var(--navy);border:1px solid #E6D2A2;box-shadow:0 2px 0 rgba(184,134,46,.18)}
+.dream-list li:nth-child(3n+2){background:var(--navy);color:#F8E7BF;border-color:var(--navy)}
+.hero .dream-n{max-width:none;margin:20px 0 0;color:#6B5A3A;font-family:"EB Garamond",Georgia,serif;font-style:italic;font-size:1.1rem}
+@media (max-width:520px){.dream{padding:28px 18px 22px}.hero .dream-k{font-size:1.5rem}.dream-list{gap:8px}.dream-list li{font-size:1.05rem;padding:9px 13px}}
 .quote{position:absolute;right:-18px;bottom:-26px;background:#fff;color:var(--navy);border-radius:14px;padding:18px 22px;box-shadow:var(--shadow);max-width:270px;transform:rotate(2deg)}
 .quote small{display:block;font-size:.68rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:6px}
 .quote b{font-size:1.02rem;line-height:1.35;display:block}
@@ -270,50 +280,14 @@ footer a:hover{color:var(--gold)}
         <a class="btn btn-line" href="#contact" data-interest="School partnership">Partner With EEFA</a>
       </div>
     </div>
-    <div class="art" aria-hidden="true">
-      <div class="ring"></div>
-      <div class="art-card">
-        <svg viewBox="0 0 480 420" xmlns="http://www.w3.org/2000/svg">
-          <rect width="480" height="420" fill="#F7EEDC"/>
-          <circle cx="360" cy="110" r="96" fill="#EAD7AE"/>
-          <path d="M0 330 Q120 300 240 322 T480 312 V420 H0Z" fill="#DCE6E8"/>
-          <!-- window -->
-          <rect x="44" y="52" width="110" height="130" rx="10" fill="#FFF8EA" stroke="#E6D3AA" stroke-width="4"/>
-          <path d="M99 52v130M44 117h110" stroke="#E6D3AA" stroke-width="4"/>
-          <!-- books on shelf -->
-          <rect x="196" y="70" width="14" height="52" rx="2" fill="#1E7C80"/>
-          <rect x="212" y="78" width="14" height="44" rx="2" fill="#E8B04B"/>
-          <rect x="228" y="66" width="14" height="56" rx="2" fill="#0E2A4D"/>
-          <rect x="190" y="122" width="62" height="6" rx="2" fill="#C9A36A"/>
-          <!-- student left -->
-          <path d="M118 306c0-56 26-92 70-92s66 36 66 92z" fill="#1E7C80"/>
-          <circle cx="186" cy="172" r="36" fill="#B97B55"/>
-          <path d="M150 166c2-26 20-40 40-40 22 0 36 14 34 34-12-10-30-14-46-10-12 3-20 8-28 16z" fill="#1F2A3A"/>
-          <!-- student right (tutor) -->
-          <path d="M262 306c0-62 22-104 68-104s66 42 66 104z" fill="#E08A4B"/>
-          <circle cx="328" cy="156" r="36" fill="#F0B48B"/>
-          <path d="M292 150c0-24 16-40 38-40 20 0 34 12 36 30-14-6-28-4-40 2-12 6-22 8-34 8z" fill="#3A2A22"/>
-          <!-- arms + paper -->
-          <path d="M214 262c26 4 48 2 66-6" stroke="#B97B55" stroke-width="16" stroke-linecap="round"/>
-          <path d="M300 250c-14 10-30 16-48 18" stroke="#F0B48B" stroke-width="16" stroke-linecap="round"/>
-          <g transform="rotate(-10 250 262)">
-            <rect x="206" y="236" width="96" height="58" rx="6" fill="#fff" stroke="#DCE3EA" stroke-width="2"/>
-            <rect x="218" y="250" width="52" height="6" rx="3" fill="#1E7C80"/>
-            <rect x="218" y="263" width="70" height="5" rx="2.5" fill="#C5D2DD"/>
-            <rect x="218" y="275" width="58" height="5" rx="2.5" fill="#C5D2DD"/>
-          </g>
-          <!-- desk -->
-          <rect x="84" y="294" width="336" height="16" rx="6" fill="#B9773E"/>
-          <rect x="108" y="308" width="12" height="96" rx="4" fill="#A0652F"/>
-          <rect x="384" y="308" width="12" height="96" rx="4" fill="#A0652F"/>
-          <!-- check badge -->
-          <circle cx="410" cy="210" r="26" fill="#fff"/>
-          <path d="M398 210l9 9 16-18" stroke="#1E7C80" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-          <!-- pencil -->
-          <g transform="rotate(28 150 280)"><rect x="118" y="276" width="64" height="9" rx="2" fill="#E8B04B"/><path d="M182 276l12 4.5-12 4.5z" fill="#3A2A22"/></g>
-        </svg>
+    <div class="art">
+      <div class="ring" aria-hidden="true"></div>
+      <div class="dream">
+        <span class="dream-ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 9.5 12 5 2 9.5l10 4.5z"/><path d="M6 11.5v4.8c3.4 2.3 8.6 2.3 12 0v-4.8"/><path d="M22 9.5v5"/></svg></span>
+        <p class="dream-k">Helping students reach their <em>dream schools</em></p>
+        <ul class="dream-list" aria-label="Example schools"><li>Harvard</li><li>Yale</li><li>Princeton</li><li>Columbia</li><li>Stanford</li><li>MIT</li><li>Penn</li><li>Cornell</li><li>Brown</li><li>Dartmouth</li><li>UChicago</li><li>Duke</li></ul>
+        <p class="dream-n">and many more</p>
       </div>
-      <div class="quote"><small>Our Belief</small><b>Potential is everywhere. Opportunity should be, too.</b></div>
     </div>
   </div>
 </section>
