@@ -79,6 +79,7 @@ header.scrolled{border-color:var(--line);box-shadow:0 4px 18px -12px rgba(14,42,
 nav ul{display:flex;gap:22px;list-style:none}
 nav a{text-decoration:none;font-weight:600;font-size:.94rem;color:var(--text);white-space:nowrap}
 nav a:hover{color:var(--teal)}
+.free{display:inline-block;margin-left:4px;padding:2px 7px;border-radius:999px;background:var(--gold);color:var(--navy-ink);font-size:.66rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;vertical-align:2px}
 .bar .btn{padding:11px 18px;font-size:.9rem;white-space:nowrap}
 .brand small{white-space:nowrap}
 .menu{display:none;background:none;border:0;cursor:pointer;width:44px;height:44px}
@@ -166,8 +167,8 @@ nav a:hover{color:var(--teal)}
 .sch-note p{color:var(--text);max-width:640px}
 
 /* Resources */
-#resources{background:var(--cream)}
-#programs .kicker,#resources .kicker,#involved .kicker{color:#186A6E}
+#resources{background:var(--paper)}
+#programs .kicker,#involved .kicker{color:#186A6E}
 .lf{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;background:var(--navy);color:#fff;border-radius:22px;padding:44px;position:relative;overflow:hidden;margin-bottom:28px}
 .lf::after{content:"";position:absolute;right:-90px;top:-90px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(232,176,75,.16),transparent 68%)}
 .lf > *{position:relative;z-index:1}
@@ -292,7 +293,7 @@ footer a:hover{color:var(--gold)}
         <li><a href="#about">About</a></li>
         <li><a href="#programs">Programs</a></li>
         <li><a href="#scholarships">Scholarships</a></li>
-        <li><a href="#resources">Resources</a></li>
+        <li><a href="#resources">Resources <span class="free">Free</span></a></li>
         <li><a href="#partners">Partnerships</a></li>
         <li><a href="#involved">Get Involved</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -310,8 +311,8 @@ footer a:hover{color:var(--gold)}
       <h1>Opportunity should have <span>no barriers.</span></h1>
       <p>Expanding access to quality education, academic enrichment, research experiences, and scholarships, so every student has the opportunity to learn, grow, and succeed.</p>
       <div class="hero-actions">
-        <a class="btn btn-gold" href="#programs">Explore Our Programs</a>
-        <a class="btn btn-line" href="#contact" data-interest="School partnership">Partner With EEFA</a>
+        <a class="btn btn-gold" href="#resources">Free Learning Resources</a>
+        <a class="btn btn-line" href="#programs">Explore Our Programs</a>
       </div>
     </div>
     <div class="art">
@@ -337,6 +338,38 @@ footer a:hover{color:var(--gold)}
     </ul>
   </div>
 </div>
+
+<section id="resources">
+  <div class="wrap">
+    <div class="head center">
+      <span class="kicker">Resources</span>
+      <h2>The right resources, all in one place.</h2>
+      <p>Trusted, free resources for every step, from state tests to college applications.</p>
+    </div>
+    <div class="lf">
+      <div>
+        <span class="lf-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6-4.5-4.2 6.1-.7z"/></svg>EEFA Partner Platform</span>
+        <h3>Lumifinch: a learning guide for every child.</h3>
+        <p>Lessons, practice, and every deadline that matters, all in one place, with an AI helper who knows each child. In English and 中文.</p>
+        <div class="lf-act"><a class="btn btn-gold" href="https://lumifinch.com/?ref=eefa" target="_blank" rel="noopener">Start Free with Lumifinch</a><small>Free to start · Grades 3–12</small></div>
+      </div>
+      <ul>
+        <li>Lessons and practice<span>NY State Tests, SHSAT, SAT, and more, with review that comes back at the right time.</span></li>
+        <li>Deadlines and reminders<span>Tests and applications in order, with a reminder before each one.</span></li>
+        <li>Opportunities for your child<span>Contests, programs, and summer options that fit.</span></li>
+      </ul>
+    </div>
+    <div class="grid res">
+      <article class="card"><div class="ic n"><svg viewBox="0 0 24 24"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"/><path d="M9 13h6M9 17h4"/></svg></div><h3>NY State Tests</h3><p>Released questions from past Grades 3–8 tests and Regents exams, straight from New York State.</p><ul class="links"><li><a href="https://www.nysedregents.org/ei/ei-math.html" target="_blank" rel="noopener">Grades 3–8 Math questions<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.nysedregents.org/ei/ei-ela.html" target="_blank" rel="noopener">Grades 3–8 ELA questions<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.nysedregents.org/" target="_blank" rel="noopener">Past Regents exams<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></article>
+      <article class="card"><div class="ic t"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div><h3>NYC High School Admissions</h3><p>Explore public high schools, apply, and prepare for the Specialized High Schools test.</p><ul class="links"><li><a href="https://www.myschools.nyc/" target="_blank" rel="noopener">MySchools<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/specialized-high-schools" target="_blank" rel="noopener">Specialized High Schools &amp; SHSAT<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.schools.nyc.gov/learning/programs/dream-program" target="_blank" rel="noopener">DREAM free SHSAT prep program<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></article>
+      <article class="card"><div class="ic g"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div><h3>SAT, PSAT &amp; AP</h3><p>Official information and free practice tests from College Board.</p><ul class="links"><li><a href="https://satsuite.collegeboard.org/sat" target="_blank" rel="noopener">SAT Suite<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://bluebook.collegeboard.org/" target="_blank" rel="noopener">Bluebook practice app<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://apstudents.collegeboard.org/" target="_blank" rel="noopener">AP Students<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></article>
+      <article class="card"><div class="ic n"><svg viewBox="0 0 24 24"><path d="M12 15l-3.5 2 1-4-3-2.7 4-.3L12 6l1.5 4 4 .3-3 2.7 1 4z"/><circle cx="12" cy="12" r="10"/></svg></div><h3>Competitions</h3><p>Respected contests in math, science, and the arts for middle and high school students.</p><ul class="links"><li><a href="https://www.mathcounts.org/" target="_blank" rel="noopener">MATHCOUNTS<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://maa.org/student-programs/amc/" target="_blank" rel="noopener">AMC 8, 10 &amp; 12<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.usabo-trc.org/" target="_blank" rel="noopener">USA Biology Olympiad<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.artandwriting.org/" target="_blank" rel="noopener">Scholastic Art &amp; Writing Awards<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.societyforscience.org/" target="_blank" rel="noopener">Society for Science competitions<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></article>
+      <article class="card"><div class="ic t"><svg viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><h3>College &amp; Financial Aid</h3><p>Search colleges and scholarships, and apply for federal and New York State aid.</p><ul class="links"><li><a href="https://bigfuture.collegeboard.org/" target="_blank" rel="noopener">BigFuture college search<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://studentaid.gov/h/apply-for-aid/fafsa" target="_blank" rel="noopener">FAFSA<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://cssprofile.collegeboard.org/" target="_blank" rel="noopener">CSS Profile<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.hesc.ny.gov/" target="_blank" rel="noopener">NYS HESC: TAP &amp; Excelsior<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></article>
+      <article class="card"><div class="ic g"><svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h7M8 11h5"/></svg></div><h3>Free Local Support</h3><p>New York City public libraries offer free homework help, programs, and study space.</p><ul class="links"><li><a href="https://www.nypl.org/" target="_blank" rel="noopener">New York Public Library<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.queenslibrary.org/" target="_blank" rel="noopener">Queens Public Library<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.bklynlibrary.org/" target="_blank" rel="noopener">Brooklyn Public Library<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></article>
+    </div>
+    <p class="res-note">Links open the official websites of each organization. EEFA Foundation is not affiliated with them.</p>
+  </div>
+</section>
 
 <section id="about">
   <div class="wrap about">
@@ -403,38 +436,6 @@ footer a:hover{color:var(--gold)}
       <p><b>Applications are not open yet.</b> Dates, eligibility, and award amounts will be announced here. Contact us to be notified.</p>
       <a class="btn btn-navy" href="#contact" data-interest="Scholarships">Get Notified</a>
     </div>
-  </div>
-</section>
-
-<section id="resources">
-  <div class="wrap">
-    <div class="head center">
-      <span class="kicker">Resources</span>
-      <h2>The right resources, all in one place.</h2>
-      <p>Trusted, free resources for every step, from state tests to college applications.</p>
-    </div>
-    <div class="lf">
-      <div>
-        <span class="lf-k"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6-4.5-4.2 6.1-.7z"/></svg>EEFA Partner Platform</span>
-        <h3>Lumifinch: a learning guide for every child.</h3>
-        <p>Lessons, practice, and every deadline that matters, all in one place, with an AI helper who knows each child. In English and 中文.</p>
-        <div class="lf-act"><a class="btn btn-gold" href="https://lumifinch.com/?ref=eefa" target="_blank" rel="noopener">Start Free with Lumifinch</a><small>Free to start · Grades 3–12</small></div>
-      </div>
-      <ul>
-        <li>Lessons and practice<span>NY State Tests, SHSAT, SAT, and more, with review that comes back at the right time.</span></li>
-        <li>Deadlines and reminders<span>Tests and applications in order, with a reminder before each one.</span></li>
-        <li>Opportunities for your child<span>Contests, programs, and summer options that fit.</span></li>
-      </ul>
-    </div>
-    <div class="grid res">
-      <article class="card"><div class="ic n"><svg viewBox="0 0 24 24"><path d="M14 3v4a1 1 0 0 0 1 1h4"/><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"/><path d="M9 13h6M9 17h4"/></svg></div><h3>NY State Tests</h3><p>Released questions from past Grades 3–8 tests and Regents exams, straight from New York State.</p><ul class="links"><li><a href="https://www.nysedregents.org/ei/ei-math.html" target="_blank" rel="noopener">Grades 3–8 Math questions<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.nysedregents.org/ei/ei-ela.html" target="_blank" rel="noopener">Grades 3–8 ELA questions<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.nysedregents.org/" target="_blank" rel="noopener">Past Regents exams<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></article>
-      <article class="card"><div class="ic t"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg></div><h3>NYC High School Admissions</h3><p>Explore public high schools, apply, and prepare for the Specialized High Schools test.</p><ul class="links"><li><a href="https://www.myschools.nyc/" target="_blank" rel="noopener">MySchools<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.schools.nyc.gov/enrollment/enroll-grade-by-grade/specialized-high-schools" target="_blank" rel="noopener">Specialized High Schools &amp; SHSAT<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.schools.nyc.gov/learning/programs/dream-program" target="_blank" rel="noopener">DREAM free SHSAT prep program<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></article>
-      <article class="card"><div class="ic g"><svg viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div><h3>SAT, PSAT &amp; AP</h3><p>Official information and free practice tests from College Board.</p><ul class="links"><li><a href="https://satsuite.collegeboard.org/sat" target="_blank" rel="noopener">SAT Suite<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://bluebook.collegeboard.org/" target="_blank" rel="noopener">Bluebook practice app<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://apstudents.collegeboard.org/" target="_blank" rel="noopener">AP Students<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></article>
-      <article class="card"><div class="ic n"><svg viewBox="0 0 24 24"><path d="M12 15l-3.5 2 1-4-3-2.7 4-.3L12 6l1.5 4 4 .3-3 2.7 1 4z"/><circle cx="12" cy="12" r="10"/></svg></div><h3>Competitions</h3><p>Respected contests in math, science, and the arts for middle and high school students.</p><ul class="links"><li><a href="https://www.mathcounts.org/" target="_blank" rel="noopener">MATHCOUNTS<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://maa.org/student-programs/amc/" target="_blank" rel="noopener">AMC 8, 10 &amp; 12<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.usabo-trc.org/" target="_blank" rel="noopener">USA Biology Olympiad<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.artandwriting.org/" target="_blank" rel="noopener">Scholastic Art &amp; Writing Awards<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.societyforscience.org/" target="_blank" rel="noopener">Society for Science competitions<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></article>
-      <article class="card"><div class="ic t"><svg viewBox="0 0 24 24"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div><h3>College &amp; Financial Aid</h3><p>Search colleges and scholarships, and apply for federal and New York State aid.</p><ul class="links"><li><a href="https://bigfuture.collegeboard.org/" target="_blank" rel="noopener">BigFuture college search<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://studentaid.gov/h/apply-for-aid/fafsa" target="_blank" rel="noopener">FAFSA<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://cssprofile.collegeboard.org/" target="_blank" rel="noopener">CSS Profile<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.hesc.ny.gov/" target="_blank" rel="noopener">NYS HESC: TAP &amp; Excelsior<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></article>
-      <article class="card"><div class="ic g"><svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h7M8 11h5"/></svg></div><h3>Free Local Support</h3><p>New York City public libraries offer free homework help, programs, and study space.</p><ul class="links"><li><a href="https://www.nypl.org/" target="_blank" rel="noopener">New York Public Library<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.queenslibrary.org/" target="_blank" rel="noopener">Queens Public Library<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li><li><a href="https://www.bklynlibrary.org/" target="_blank" rel="noopener">Brooklyn Public Library<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul></article>
-    </div>
-    <p class="res-note">Links open the official websites of each organization. EEFA Foundation is not affiliated with them.</p>
   </div>
 </section>
 
